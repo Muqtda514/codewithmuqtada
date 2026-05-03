@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Codewithmuqtada | Web Dev Courses & Advanced Development</title>
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: Poppins + Inter -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="nav-container">
+      <div class="logo">
+        <h1><i class="fas fa-code"></i> Codewithmuqtada</h1>
+        <span>master the web • advanced dev labs</span>
+      </div>
+      <ul class="nav-links">
+        <li><button class="nav-link active" data-page="home"><i class="fas fa-home"></i> Home</button></li>
+        <li><button class="nav-link" data-page="courses"><i class="fas fa-laptop-code"></i> Courses</button></li>
+        <li><button class="nav-link" data-page="advanced"><i class="fas fa-microchip"></i> Advanced</button></li>
+        <li><button class="nav-link" data-page="resources"><i class="fas fa-link"></i> Resources</button></li>
+        <li><button class="nav-link" data-page="projects"><i class="fas fa-folder-open"></i> Projects</button></li>
+        <li><button class="nav-link" data-page="testimonials"><i class="fas fa-comment-dots"></i> Reviews</button></li>
+        <li><button class="nav-link" data-page="blog"><i class="fas fa-newspaper"></i> Blog</button></li>
+        <li><button class="nav-link" data-page="contact"><i class="fas fa-envelope"></i> Contact</button></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="pages-container">
+    <!-- ================= PAGE 1: HOME ================= -->
+    <div id="home" class="page active-page">
+      <div class="hero-flex">
+        <div class="hero-text">
+          <div class="section-title">Build <span style="color:#7aa2f7;">Modern Web Apps</span></div>
+          <p class="subhead">Learn frontend, backend & advanced architectures with Codewithmuqtada. Industry-grade
+            courses & real-world projects.</p>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin: 1.5rem 0;">
+            <a href="#" class="ext-link" style="background:#2563eb20; padding: 8px 18px; border-radius: 30px;"><i
+                class="fab fa-github"></i> GitHub Learning</a>
+            <a href="https://developer.mozilla.org/" target="_blank" class="ext-link"
+              style="background:#2563eb20; padding: 8px 18px; border-radius: 30px;"><i class="fab fa-firefox"></i> MDN
+              Web Docs</a>
+          </div>
+          <p><i class="fas fa-check-circle" style="color:#3b82f6;"></i> 100+ hands-on tutorials & advanced modules</p>
+          <p><i class="fas fa-rocket"></i> From zero to modern full-stack + cloud</p>
+        </div>
+        <div class="hero-img">
+          <img src="sigma web dev.jpeg" alt="coding workspace" style="width:100%; border-radius: 24px;">
+        </div>
+      </div>
+      <div style="margin-top: 3rem;">
+        <h3><i class="fas fa-graduation-cap"></i> Featured paths</h3>
+        <div class="grid-cards" style="margin-top: 1.5rem;">
+          <div class="card"><img class="card-img" src="https://picsum.photos/id/26/300/180" alt="frontend">
+            <h3>Frontend Masters</h3>
+            <p>React, Vue, animations, responsive design</p><a href="#" class="ext-link">Explore →</a>
+          </div>
+          <div class="card"><img class="card-img" src="https://picsum.photos/id/106/300/180" alt="backend">
+            <h3>Backend & APIs</h3>
+            <p>Node.js, Express, GraphQL, databases</p><a href="#" class="ext-link">Explore →</a>
+          </div>
+          <div class="card"><img class="card-img" src="https://picsum.photos/id/91/300/180" alt="advanced">
+            <h3>Advanced Dev</h3>
+            <p>Microservices, Docker, AI integrations</p><a href="#" class="ext-link">Explore →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PAGE 2: COURSES ================= -->
+    <div id="courses" class="page">
+      <div class="section-title"><i class="fas fa-book-open"></i> Web Development Courses</div>
+      <p class="subhead">Structured learning from beginner to job-ready advanced developer</p>
+      <div class="grid-cards">
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/1/300/180" alt="HTML/CSS">
+          <h3>HTML5 & CSS3 Mastery</h3>
+          <p>Flex, Grid, Animations, Modern design systems.</p><a href="https://css-tricks.com/" target="_blank"
+            class="ext-link"><i class="fas fa-external-link-alt"></i> CSS Tricks</a>
+        </div>
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/13/300/180" alt="JavaScript">
+          <h3>JavaScript Deep Dive</h3>
+          <p>ES6+, async patterns, DOM, closures, OOP.</p><a href="https://javascript.info/" target="_blank"
+            class="ext-link"><i class="fas fa-external-link-alt"></i> JS Info</a>
+        </div>
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/82/300/180" alt="React">
+          <h3>React & Next.js</h3>
+          <p>Hooks, SSR, performance, state management.</p><a href="https://react.dev/" target="_blank"
+            class="ext-link">React Docs</a>
+        </div>
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/20/300/180" alt="backend">
+          <h3>Node.js & Express</h3>
+          <p>REST APIs, JWT, MongoDB, deployment.</p><a href="https://nodejs.org/" target="_blank" class="ext-link">Node
+            Official</a>
+        </div>
+      </div>
+      <div class="resource-list" style="justify-content:center; margin-top:2rem;">
+        <div class="resource-card"><a href="https://www.freecodecamp.org/" target="_blank"><i
+              class="fab fa-free-code-camp"></i> freeCodeCamp</a></div>
+        <div class="resource-card"><a href="https://frontendmasters.com/" target="_blank"><i
+              class="fas fa-chalkboard-user"></i> Frontend Masters</a></div>
+      </div>
+    </div>
+
+    <!-- ================= PAGE 3: ADVANCED DEVELOPMENT ================= -->
+    <div id="advanced" class="page">
+      <div class="section-title"><i class="fas fa-cogs"></i> Advanced Development</div>
+      <p class="subhead">Scale your skills: cloud, containers, system design & next-gen frameworks</p>
+      <div class="grid-cards">
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/160/300/180" alt="docker">
+          <h3>Docker & K8s</h3>
+          <p>Containerization, orchestration, microservices deployment.</p><a href="https://kubernetes.io/"
+            target="_blank" class="ext-link">K8s official</a>
+        </div>
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/24/300/180" alt="graphql">
+          <h3>GraphQL & Apollo</h3>
+          <p>Federated schemas, realtime subscriptions, advanced queries.</p><a href="https://graphql.org/"
+            target="_blank" class="ext-link">GraphQL</a>
+        </div>
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/145/300/180" alt="serverless">
+          <h3>Serverless & Cloud</h3>
+          <p>AWS Lambda, Cloud functions, edge computing.</p><a href="https://aws.amazon.com/" target="_blank"
+            class="ext-link">AWS</a>
+        </div>
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/0/300/180" alt="ai">
+          <h3>AI in Web Dev</h3>
+          <p>LLM integration, vector dbs, intelligent apps.</p><a href="https://huggingface.co/" target="_blank"
+            class="ext-link">Hugging Face</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PAGE 4: RESOURCES (link programming websites) ================= -->
+    <div id="resources" class="page">
+      <div class="section-title"><i class="fas fa-database"></i> Programming & Dev Resources</div>
+      <p class="subhead">Handpicked websites, docs, communities to level up your code.</p>
+      <div class="resource-list" style="flex-direction: column; gap: 1rem;">
+        <div class="resource-card"><a href="https://stackoverflow.com/" target="_blank"><i
+              class="fab fa-stack-overflow"></i> Stack Overflow — dev Q&A</a></div>
+        <div class="resource-card"><a href="https://github.com/" target="_blank"><i class="fab fa-github"></i> GitHub —
+            open source & collaboration</a></div>
+        <div class="resource-card"><a href="https://dev.to/" target="_blank"><i class="fab fa-dev"></i> DEV Community —
+            blogs & trends</a></div>
+        <div class="resource-card"><a href="https://web.dev/" target="_blank"><i class="fas fa-chrome"></i> web.dev —
+            performance & best practices</a></div>
+        <div class="resource-card"><a href="https://www.w3schools.com/" target="_blank"><i class="fab fa-html5"></i>
+            W3Schools — quick references</a></div>
+      </div>
+      <div style="margin-top: 2.5rem;"><img src="https://picsum.photos/id/42/700/200"
+          style="width:100%; border-radius: 36px; object-fit: cover;" alt="resources banner"></div>
+      <div class="resource-list" style="margin-top: 1.5rem;">
+        <div class="resource-card"><a href="https://roadmap.sh/" target="_blank"><i class="fas fa-map"></i> Developer
+            Roadmaps</a></div>
+        <div class="resource-card"><a href="https://cssbattle.dev/" target="_blank"><i class="fas fa-gamepad"></i> CSS
+            Battle</a></div>
+      </div>
+    </div>
+
+    <!-- ================= PAGE 5: PROJECTS ================= -->
+    <div id="projects" class="page">
+      <div class="section-title"><i class="fas fa-project-diagram"></i> Real-World Projects</div>
+      <p class="subhead">Showcase apps built with modern stacks — inspire your portfolio</p>
+      <div class="grid-cards">
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/2/300/180" alt="ecommerce">
+          <h3>Full-Stack E‑commerce</h3>
+          <p>Next.js, Stripe, Prisma, Auth.js. Complete payment flow.</p><a href="https://nextjs.org/" target="_blank"
+            class="ext-link">Next.js Docs</a>
+        </div>
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/35/300/180" alt="dashboard">
+          <h3>Analytics Dashboard</h3>
+          <p>React + D3, realtime charts, TailwindCSS.</p><a href="https://d3js.org/" target="_blank"
+            class="ext-link">D3 library</a>
+        </div>
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/169/300/180" alt="ai app">
+          <h3>AI Image Generator</h3>
+          <p>OpenAI API, Node.js, serverless functions.</p><a href="https://openai.com/" target="_blank"
+            class="ext-link">OpenAI</a>
+        </div>
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/96/300/180" alt="social">
+          <h3>Social Media Clone</h3>
+          <p>MERN stack, socket.io realtime messaging.</p><a href="https://socket.io/" target="_blank"
+            class="ext-link">Socket.io</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PAGE 6: TESTIMONIALS ================= -->
+    <div id="testimonials" class="page">
+      <div class="section-title"><i class="fas fa-star"></i> Student & Dev Reviews</div>
+      <p class="subhead">What our community says about Codewithmuqtada advanced courses</p>
+      <div class="grid-cards">
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/64/300/180" alt="avatar">
+          <h3>Alex Morgan</h3>
+          <p>"The advanced microservices module changed my career! Real Kubernetes labs."</p>
+          <div><i class="fas fa-star" style="color:gold;"></i><i class="fas fa-star" style="color:gold;"></i><i
+              class="fas fa-star" style="color:gold;"></i><i class="fas fa-star" style="color:gold;"></i><i
+              class="fas fa-star"></i></div>
+        </div>
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/83/300/180" alt="user">
+          <h3>Priya Sharma</h3>
+          <p>"React + Next.js course gave me confidence to build production apps. Highly recommend!"</p>
+          <div><i class="fas fa-star" style="color:gold;"></i><i class="fas fa-star" style="color:gold;"></i><i
+              class="fas fa-star" style="color:gold;"></i><i class="fas fa-star" style="color:gold;"></i><i
+              class="fas fa-star-half-alt"></i></div>
+        </div>
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/27/300/180" alt="dev">
+          <h3>James Carter</h3>
+          <p>"GraphQL + serverless content is unmatched. Got a promotion after finishing the advanced track!"</p><a
+            href="https://www.linkedin.com/learning/" target="_blank" class="ext-link">LinkedIn Learning</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PAGE 7: BLOG ================= -->
+    <div id="blog" class="page">
+      <div class="section-title"><i class="fas fa-pen-fancy"></i> Latest Articles & Insights</div>
+      <p class="subhead">Tutorials, trends, deep dives into web engineering</p>
+      <div class="grid-cards">
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/15/300/180" alt="blog1">
+          <h3>Mastering Tailwind + Framer Motion</h3>
+          <p>Advanced animations, micro-interactions.</p><a href="https://www.framer.com/motion/" target="_blank"
+            class="ext-link">Read more →</a>
+        </div>
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/29/300/180" alt="blog2">
+          <h3>Building Microfrontends with Module Federation</h3>
+          <p>Scale frontend teams with Webpack 5.</p><a href="https://webpack.js.org/concepts/module-federation/"
+            target="_blank" class="ext-link">Webpack Fed</a>
+        </div>
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/119/300/180" alt="blog3">
+          <h3>TypeScript for Full-Stack Safety</h3>
+          <p>Advanced patterns, decorators, Zod validation.</p><a href="https://www.typescriptlang.org/" target="_blank"
+            class="ext-link">TypeScript</a>
+        </div>
+        <div class="card"><img class="card-img" src="https://picsum.photos/id/155/300/180" alt="blog4">
+          <h3>Observability in Node.js</h3>
+          <p>OpenTelemetry, logging & metrics.</p><a href="https://opentelemetry.io/" target="_blank"
+            class="ext-link">OpenTelemetry</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PAGE 8: CONTACT ================= -->
+    <div id="contact" class="page">
+      <div class="section-title"><i class="fas fa-address-card"></i> Get in Touch</div>
+      <p class="subhead">Questions? Reach out — we'd love to collaborate and mentor you</p>
+      <div class="contact-form">
+        <form id="demo-contact">
+          <div class="input-group"><input type="text" placeholder="Your name" required></div>
+          <div class="input-group"><input type="email" placeholder="Email address" required></div>
+          <div class="input-group"><textarea rows="4" placeholder="Tell us about your dev goals..."></textarea></div>
+          <button type="submit" class="btn-glow"><i class="fas fa-paper-plane"></i> Send Message</button>
+        </form>
+        <div style="margin-top: 2rem;">
+          <p><i class="fab fa-discord"></i> Join our dev community: <a href="https://discord.com/" target="_blank"
+              class="ext-link">Discord Server</a> | <i class="fab fa-github"></i> <a href="https://github.com/"
+              target="_blank" class="ext-link">Open Source</a></p>
+        </div>
+      </div>
+      <div style="margin-top: 2rem;"><img src="https://picsum.photos/id/26/800/150"
+          style="width:100%; border-radius: 32px; opacity:0.7;"></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Codewithmuqtada — Empowering developers with modern web & advanced engineering. All resources open to
+      learning.</p>
+    <p><i class="fas fa-heart" style="color:#f472b6;"></i> Code. Build. Innovate.</p>
+  </footer>
+
+  <script>
+    // Page switching logic (8 pages)
+    const pages = document.querySelectorAll('.page');
+    const navButtons = document.querySelectorAll('.nav-link');
+
+    function activatePage(pageId) {
+      // hide all pages
+      pages.forEach(page => {
+        page.classList.remove('active-page');
+      });
+      const targetPage = document.getElementById(pageId);
+      if (targetPage) targetPage.classList.add('active-page');
+
+      // update active button style
+      navButtons.forEach(btn => {
+        const btnPage = btn.getAttribute('data-page');
+        if (btnPage === pageId) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+      // optional scroll to top of container
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    navButtons.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const pageId = btn.getAttribute('data-page');
+        if (pageId) activatePage(pageId);
+      });
+    });
+
+    // simple contact form feedback (prevent default)
+    const contactForm = document.getElementById('demo-contact');
+    if (contactForm) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        alert('✨ Thanks for reaching out! Our team will connect soon. (Demo mode)');
+        contactForm.reset();
+      });
+    }
+
+    // initial active page check in case
+    const currentActive = document.querySelector('.nav-link.active');
+    if (currentActive) {
+      const defaultPage = currentActive.getAttribute('data-page');
+      if (defaultPage) activatePage(defaultPage);
+    }
+
+    // additional hover animations & image links: external links are set to open safely
+    const allExtLinks = document.querySelectorAll('.ext-link');
+    allExtLinks.forEach(link => {
+      if (link.getAttribute('href') && (link.getAttribute('href').startsWith('http') || link.getAttribute('href').startsWith('https'))) {
+        link.setAttribute('target', '_blank');
+        link.setAttribute('rel', 'noopener noreferrer');
+      }
+    });
+
+    // smooth decorative animation for cards entrance (already CSS keyframes)
+    console.log('Codewithmuqtada — ready with 8 pages, animations, resources!');
+  </script>
+</body>
+
+</html>
+```
